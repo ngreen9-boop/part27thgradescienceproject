@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Water Cycle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>The Water Cycle</h1>
+        <p>Explore how water moves through Earth's systems — from the oceans to the clouds and back again.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#evaporation">Evaporation</a></li>
+            <li><a href="#condensation">Condensation</a></li>
+            <li><a href="#precipitation">Precipitation</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="evaporation">
+            <h2>Evaporation</h2>
+            <ul>
+                <li>Occurs when the Sun heats water from oceans, lakes, and rivers.</li>
+                <li>Water changes from a liquid into a gas called water vapor.</li>
+                <li>This vapor rises into the atmosphere, beginning the water cycle process.</li>
+            </ul>
+        </section>
+
+        <section id="condensation">
+            <h2>Condensation</h2>
+            <ul>
+                <li>As water vapor cools, it turns back into liquid droplets.</li>
+                <li>These droplets gather to form clouds in the atmosphere.</li>
+                <li>Condensation is the opposite of evaporation and is key to cloud formation.</li>
+            </ul>
+        </section>
+
+        <section id="precipitation">
+            <h2>Precipitation</h2>
+            <ul>
+                <li>When clouds become heavy, water falls back to Earth as precipitation.</li>
+                <li>This can be rain, snow, sleet, or hail depending on temperature.</li>
+                <li>Precipitation refills lakes, rivers, and oceans, continuing the cycle.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 7th Grade Science Project | Designed by Students</p>
+    </footer>
+</body>
+</html>
+/* General Page Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #eaf6ff;
+    color: #033e6b;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #0e7cc1, #4ab3e6);
+    color: white;
+    text-align: center;
+    padding: 2em 1em;
+}
+
+header h1 {
+    margin-bottom: 0.3em;
+    font-size: 2.5em;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #0e7cc1;
+    text-align: center;
+    padding: 0.5em 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 1.5em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #aee4ff;
+}
+
+/* Main Sections */
+main {
+    padding: 2em;
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.5em 2em;
+    margin-bottom: 1.5em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    border-bottom: 2px solid #0e7cc1;
+    padding-bottom: 0.4em;
+    color: #065a91;
+}
+
+ul {
+    margin-top: 1em;
+}
+
+ul li {
+    margin: 0.5em 0;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #0e7cc1;
+    color: white;
+    padding: 1em;
+    font-size: 0.9em;
+}
+
